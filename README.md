@@ -233,7 +233,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## Citation
 
-[Software v1.0.0](https://github.com/mahitha-ada/docker-multistage-builds/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+[Software v1.0.1](https://github.com/mahitha-ada/docker-multistage-builds/releases/tag/v1.0.1) is maintained by [@mahitha-ada](https://github.com/mahitha-ada). Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
 
 Related reading by Mahitha Adapa in DZone — [Docker Multi-Stage Builds: Optimizing Development and Production Workflows](https://dzone.com/articles/docker-multi-stage-builds-image-optimization).
 

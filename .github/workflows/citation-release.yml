@@ -9,20 +9,24 @@ permissions:
   contents: write
 jobs:
   release:
-    if: github.repository == 'mahitha-ada/docker-multistage-builds' && github.event.head_commit.message == 'Publish v1.0.0 with citations and reproduction guides'
+    if: github.repository == 'mahitha-ada/docker-multistage-builds' && github.event.head_commit.message == 'Credit the project maintainer in v1.0.1 software citations'
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-    - name: Publish v1.0.0 at this exact commit
+    - name: Publish v1.0.1 at this exact commit
       env:
         GH_TOKEN: ${{ github.token }}
         GH_REPO: ${{ github.repository }}
         NOTES: |-
+          This release supersedes the software attribution in v1.0.0. Cite the project using its maintainer account, mahitha-ada. The linked articles retain their published bylines.
+
+          This release supersedes the software attribution in v1.0.1. Cite the project using its maintainer account, mahitha-ada. The linked articles retain their published bylines.
+
           Build single-stage and multi-stage images for four languages and compare their sizes on the same Docker host.
 
-          [Reproduction guide](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.0/README.md) · [BibTeX](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.0/citation.bib) · [Citation metadata](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.0/CITATION.cff)
+          [Reproduction guide](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.1/README.md) · [BibTeX](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.1/citation.bib) · [Citation metadata](https://github.com/mahitha-ada/docker-multistage-builds/blob/v1.0.1/CITATION.cff)
 
           [Docker Multi-Stage Builds: Optimizing Development and Production Workflows](https://dzone.com/articles/docker-multi-stage-builds-image-optimization)
       run: |
         set -eu
-        gh release create v1.0.0 --target "$GITHUB_SHA" --title "v1.0.0" --notes "$NOTES"
+        gh release create v1.0.1 --target "$GITHUB_SHA" --title "v1.0.1" --notes "$NOTES"
