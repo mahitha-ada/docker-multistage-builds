@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your work.
+type: software
+title: Docker multi-stage builds for Go, Node.js, Python and Java
+authors:
+- family-names: Adapa
+  given-names: Mahitha
+repository-code: https://github.com/mahitha-ada/docker-multistage-builds
+abstract: Build single-stage and multi-stage images for four languages and compare their sizes on the same Docker
+  host.
+keywords:
+- docker
+- multi-stage-builds
+- dockerfile
+- go
+- java
+- nodejs
+- python
+- image-optimization
+license: MIT
+references:
+- type: blog
+  authors:
+  - family-names: Adapa
+    given-names: Mahitha
+  title: 'Docker Multi-Stage Builds: Optimizing Development and Production Workflows'
+  url: https://dzone.com/articles/docker-multi-stage-builds-image-optimization
+  year: 2025
+version: 1.0.0
+date-released: '2026-12-28'

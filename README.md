@@ -1,5 +1,7 @@
 # Docker Multi-Stage Build Examples
 
+[Cite this work](#citation) · [Report a reproduction](https://github.com/mahitha-ada/docker-multistage-builds/issues/new?template=reproduction.yml) · [Related projects](#related-projects)
+
 This repository contains practical examples of Docker multi-stage builds across multiple programming languages. It demonstrates how multi-stage builds can significantly reduce image size, improve security, and speed up deployments.
 
 ## What Are Multi-Stage Builds?
@@ -31,7 +33,7 @@ This repository includes examples for:
 ## Repository Structure
 
 ```
-docker-multistage-examples/
+docker-multistage-builds/
 ├── diagrams/             # Visual documentation (flow diagrams, charts)
 ├── scripts/              # Automation scripts
 │   ├── demo.sh          # Main demo script (recommended)
@@ -66,8 +68,8 @@ Each language directory contains:
 1. Clone this repository:
 
    ```bash
-   git clone <repository-url>
-   cd docker-multistage-examples
+   git clone https://github.com/mahitha-ada/docker-multistage-builds.git
+   cd docker-multistage-builds
    ```
 
 2. **Run the complete demo** (recommended):
@@ -175,14 +177,14 @@ The examples demonstrate several advanced multi-stage build techniques:
 
 ## Actual Results
 
-When you run `./scripts/demo.sh`, you'll see these actual size reductions:
+The original comparison recorded these image sizes. Run `bash scripts/demo.sh` to compare on your machine.
 
 - **Go**: 1.13GB → 9.08MB (**99.2% reduction**)
 - **Node.js**: 1.14GB → 130MB (**88.6% reduction**)
 - **Python**: 1.34GB → 250MB (**81.3% reduction**)
 - **Java**: 1.4GB → 297MB (**78.8% reduction**)
 
-These aren't theoretical numbers - they're reproducible results you can achieve by running the demo script.
+Image sizes depend on platform, build context and base image versions.
 
 For detailed analysis of these results, see [SIZE_COMPARISON.md](SIZE_COMPARISON.md).
 
@@ -222,9 +224,21 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+[MIT](LICENSE)
 
 ## Acknowledgments
 
 - Docker documentation on [multi-stage builds](https://docs.docker.com/build/building/multi-stage/)
 - The Docker community for sharing best practices
+
+## Citation
+
+[Software v1.0.0](https://github.com/mahitha-ada/docker-multistage-builds/releases/tag/v1.0.0) by Mahitha Adapa. Use the software entry in [citation.bib](citation.bib) and record the exact revision used. [Citation File Format metadata](CITATION.cff).
+
+Related reading by Mahitha Adapa in DZone — [Docker Multi-Stage Builds: Optimizing Development and Production Workflows](https://dzone.com/articles/docker-multi-stage-builds-image-optimization).
+
+## Related projects
+
+- [Micronaut Kafka Streams demo and chaos engineering benchmark](https://github.com/mahitha-ada/kafka-streams)
+- [Docker development workflow with Node.js, PostgreSQL and Redis](https://github.com/mahitha-ada/docker-dev-workflow)
+- [Docker performance comparison with Node.js and Apache JMeter](https://github.com/mahitha-ada/docker-performance-optimization)
